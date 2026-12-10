@@ -1,7 +1,7 @@
+import 'dotenv/config';
 import express from 'express';
 import cors from 'cors';
 import cookieParser from 'cookie-parser';
-import dotenv from 'dotenv';
 import helmet from 'helmet';
 import rateLimit from 'express-rate-limit';
 import { resetAllData } from './utils/dataStore.js';
@@ -13,8 +13,6 @@ import attendanceRoutes from './routes/attendance.js';
 import leaveRoutes from './routes/leaves.js';
 import dashboardRoutes from './routes/dashboard.js';
 import rbacRoutes from './routes/rbac.js';
-
-dotenv.config();
 
 const app = express();
 const PORT = process.env.PORT || 4000;
