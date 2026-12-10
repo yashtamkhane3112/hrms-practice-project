@@ -7,6 +7,20 @@ departments, attendance and leave requests.
 This is a practice project, so the backend is a simple mock API that stores
 data in JSON files instead of a real database.
 
+## Screenshots
+
+### Dashboard
+
+![HRMS dashboard showing employee and department summary cards](docs/screenshots/dashboard.png)
+
+### Employee management
+
+![HRMS employee management table with search and department filters](docs/screenshots/employees.png)
+
+### Role based access control
+
+![HRMS access control permission matrix](docs/screenshots/permissions.png)
+
 ## What it does
 
 - Login with different roles: **admin**, **manager** and **employee**
